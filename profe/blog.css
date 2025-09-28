@@ -1,0 +1,83 @@
+body {
+    margin: 100px;
+    background-image: url(nomico.jpg);
+}
+nav{
+    background: rgb(70, 68, 68);
+    height: 200px;
+    margin: 0px -100px;
+    position: relative;
+    top: -100px;
+}
+/* texto principal */
+ nav h1{
+    text-align: center;
+    text-decoration:wavy;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    color: rgb(255, 255, 255);
+    font-size: 70px;
+}
+/* barra de navegacion, para moverla */
+ul li{
+list-style: none;
+padding: 7px;
+display: inline-block;
+margin:3px;
+border: 2px solid black;
+background-color: rgb(144, 144, 187);
+border-radius: 17%;
+}
+nav ul{
+    float: right;
+    position: relative;
+    top: -75px;
+}
+.uno{
+    background-color: rgba(77, 75, 73, 0.847);
+     text-align: center;
+}
+
+.titulo{
+    color: brown;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:30px;
+    text-align: center;
+    
+}
+.art1 time{
+    color: brown;
+}
+.art1 p{
+    color: white;
+}
+    
+.art2{
+    background-color: rgba(77, 75, 73, 0.847);
+    border-radius: 3%;
+    text-align: center;
+    height: 600px;
+}
+.art2 time{
+    color: brown;
+}
+
+.art2 h2{
+    color: brown;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size:40px;
+}
+.art2 p{
+    color: white;
+}
+
+footer{
+    background-color: rgba(77, 75, 73, 0.847); 
+    position: relative;
+    top: 40px;
+    height: 50px;
+    border-radius: 3%;
+}
+footer p{
+    color: brown;
+    text-align: center;
+}

@@ -1,0 +1,120 @@
+/* ========================================
+   ESTILOS GLOBALES (mantenidos del original)
+   ======================================== */
+body {
+    margin: 100px;
+    background-image: url(nomico.jpg);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; /* Fuente consistente del original */
+}
+
+/* ========================================
+   NAVEGACIÓN (mantenida sin cambios en valores)
+   ======================================== */
+nav {
+    background: rgb(70, 68, 68);
+    height: 200px;
+    margin: 0px -100px;
+    position: relative;
+    top: -100px;
+}
+
+nav h1 {
+    text-align: center;
+    color: rgb(255, 255, 255);
+    font-size: 70px;
+}
+
+nav ul {
+    float: right;
+    position: relative;
+    top: -75px;
+   
+}
+
+nav ul li {
+    padding: 7px;
+    display: inline-block;
+    margin: 8px;
+    border: 2px solid black;
+    background-color: rgb(144, 144, 187);
+    border-radius: 17%;
+}
+nav a{
+    text-decoration: none;
+}
+
+
+/* Sección de galería */
+.galeria {
+    background-color: rgba(77, 75, 73, 0.847);
+    border-radius: 3%;
+    padding: 70px;
+    text-align: center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Grid fijo de 3 columnas */
+    gap: 20px; /* Espaciado fijo entre tarjetas */
+    max-width: 1000px; /* Ancho fijo para el grid */
+    margin-left: 20%;
+}
+
+/* Tarjetas individuales de la galería */
+.tarjeta-galeria {
+background-color: rgba(42, 33, 33, 0.9); /* Similar al nav para profundidad */
+border-radius: 3%;
+border:  3px solid black;
+overflow: hidden;
+transition: 0.3s ease; 
+}
+
+.tarjeta-galeria:hover {
+    transform:scale(1.05); 
+}
+
+.tarjeta-galeria img {
+    width: 100%;
+    background-position: center center;
+    background: cover; /* Ajusta imagen sin distorsión */
+}
+
+.contenido-tarjeta {
+    padding: 15px;
+}
+
+.titulo-tarjeta {
+    color: brown;
+    font-size: 20px;
+}
+
+.descripcion-tarjeta {
+    color: white;
+    line-height: 1.5; /* Espaciado para legibilidad */
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.fecha-tarjeta {
+    color: brown;
+    font-size: 12px;
+    display: block;
+}
+
+/* ========================================
+   PIE DE PÁGINA (mantenido igual)
+   ======================================== */
+footer {
+    background-color: rgba(77, 75, 73, 0.847);
+    position: relative;
+    top: 99px;
+    width:2056px;
+    height: 200px;
+    margin-left: -7%;
+}
+
+footer p {
+    color: brown;
+    text-align: center;
+    position: relative;
+    top: 50%;
+    margin: 0;
+    font-size: 30px;
+}
